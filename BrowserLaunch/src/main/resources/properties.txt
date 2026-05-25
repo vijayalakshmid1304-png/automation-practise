@@ -1,0 +1,7 @@
+# Properties for automation tests
+# Replace these placeholder values with your real credentials before running tests
+username=demo_user
+password=demo_pass
+url=https://practicetestautomation.com/practice-test-login/
+browser=chrome
+timeout=30
